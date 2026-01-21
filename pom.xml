@@ -23,7 +23,17 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
+<<<<<<< HEAD
 
+=======
+    <!-- Source: https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
+    <dependency>
+        <groupId>org.junit.jupiter</groupId>
+        <artifactId>junit-jupiter-api</artifactId>
+        <version>5.14.2</version>
+        <scope>test</scope>
+    </dependency>
+>>>>>>> 3a45aa770007373fca4c8ae236bdd7fc39b07fbc
     <build>
         <plugins>
             <plugin>
